@@ -1,0 +1,123 @@
+ body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 20px 40px;
+}
+
+form {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1f3a93;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 2px #ccc;
+}
+
+form input {
+  flex: 1;
+  height: 45px;
+  padding: 0 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+  outline: none;
+}
+
+form button {
+  height: 45px;
+  padding: 0 25px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #1f3a93, #00bcd4);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 188, 212, 0.4);
+}
+
+.outerdiv {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+}
+
+.outerdiv ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.outerdiv ul li {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  color: #333;
+  padding: 12px 18px;
+  font-size: 18px;
+  margin-bottom: 15px;
+  position: relative;
+  border-left: 6px solid #00bcd4;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.outerdiv ul li:hover {
+  transform: translateX(5px);
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.outerdiv ul li span {
+  color: #ff4c4c;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.outerdiv ul li span:hover {
+  transform: scale(1.2);
+}
+
+.checked {
+  text-decoration: line-through;
+  color: gray;
+}
+.error {
+  color: red;
+  background: #ffe0e0;
+  border: 1px solid red;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
